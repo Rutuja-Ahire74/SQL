@@ -1,0 +1,31 @@
+CREATE DATABASE COMPANYYY;
+use COMPANYYY;
+
+create table EMPLOYEE1 (
+	 EMPLOYEE1_ID INT primary key,
+     NAME varchar(100) NOT NULL ,
+     POSITION varchar(50),
+     DEPARTMENT varchar(50),
+     HIRE_DATE DATE ,
+     SALARY numeric (10,2)
+);
+
+SELECT * FROM EMPLOYEE1;
+
+INSERT INTO EMPLOYEE1 ( EMPLOYEE1_ID, NAME ,POSITION , DEPARTMENT,HIRE_DATE,SALARY)
+	values ( 7, "VARUN", "DEVLOPER","IT", "2021-05-15" , 30000.00),
+			(2,"SHADDHA","DATA ANALYST ","DATA SCIENCE", "2022-06-17", 400000),
+            ( 3, "KATRINA", "DEVLOPER","IT", "2021-01-11" , 30000.00),
+            ( 4, "VIKEY", "HR MANAGER","HUMAN RESOURCE", "2016-05-19" , 50000.00),
+            ( 5, "KARISHMA", "MAKETING SPECIALIST","MARKETIONG", "2020-07-10" , 15000.00),
+            ( 6, "RANBIR", "SALES EXECUTIVE","SALES", "2023-02-12" , 62000.00);
+            
+ALTER TABLE EMPLOYEE1
+RENAME column NAME TO Name;
+
+
+            
+            
+ 
+
+
